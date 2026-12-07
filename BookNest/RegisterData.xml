@@ -1,0 +1,111 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Register">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" minOccurs="0" />
+                <xs:element name="Full_Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="Phone" type="xs:string" minOccurs="0" />
+                <xs:element name="Password" type="xs:string" minOccurs="0" />
+                <xs:element name="Confirm_Password" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Register>
+    <Id>2</Id>
+    <Full_Name>Pihu Desai</Full_Name>
+    <Email>pihudesai38@gmail.com</Email>
+    <Phone>8888888888</Phone>
+    <Password>123456</Password>
+    <Confirm_Password>123456</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>4</Id>
+    <Full_Name>Tom</Full_Name>
+    <Email>tdesai12@rku.ac.in</Email>
+    <Phone>8888888888</Phone>
+    <Password>12345</Password>
+    <Confirm_Password>12345</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>5</Id>
+    <Full_Name>grushi</Full_Name>
+    <Email>gdesai23@rku.ac.in</Email>
+    <Phone>8888888889</Phone>
+    <Password>123</Password>
+    <Confirm_Password>123</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>6</Id>
+    <Full_Name>Pihu Desai</Full_Name>
+    <Email>pihudesai38@gmail.com</Email>
+    <Phone>8888888888</Phone>
+    <Password>123456</Password>
+    <Confirm_Password>123456</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>7</Id>
+    <Full_Name>Pihu Desai</Full_Name>
+    <Email>pihudesai38@gmail.com</Email>
+    <Phone>8888888888</Phone>
+    <Password>123456</Password>
+    <Confirm_Password>123456</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>8</Id>
+    <Full_Name>PIHU DESAI</Full_Name>
+    <Email>pdesai574@rku.ac.in</Email>
+    <Phone>9876543219</Phone>
+    <Password>123456</Password>
+    <Confirm_Password>123456</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>9</Id>
+    <Full_Name>PIHU DESAI</Full_Name>
+    <Email>pdesai574@rku.ac.in</Email>
+    <Phone>9876543219</Phone>
+    <Password>123456</Password>
+    <Confirm_Password>123456</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>10</Id>
+    <Full_Name>jamna desai</Full_Name>
+    <Email>jamna@gmail.com</Email>
+    <Phone>9876543211</Phone>
+    <Password>jamna@123</Password>
+    <Confirm_Password>jamna@123</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>11</Id>
+    <Full_Name>jamna</Full_Name>
+    <Email>jamna@gmail.com</Email>
+    <Phone>9876543211</Phone>
+    <Password>jamna@123</Password>
+    <Confirm_Password>jamna@123</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>12</Id>
+    <Full_Name>Desai Pihu</Full_Name>
+    <Email>pdesai574@rku.ac.in</Email>
+    <Phone>1234567895</Phone>
+    <Password>1234</Password>
+    <Confirm_Password>1234</Confirm_Password>
+  </Register>
+  <Register>
+    <Id>13</Id>
+    <Full_Name>grushi</Full_Name>
+    <Email>gpatel74@rku.ac.in</Email>
+    <Phone>1234567896</Phone>
+    <Password>123</Password>
+    <Confirm_Password>123</Confirm_Password>
+  </Register>
+</NewDataSet>
